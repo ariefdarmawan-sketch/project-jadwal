@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Guest Speaker Schedule</title>
+
+<style>
+body{
+    margin:0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:#eef2f7;
+}
+
+.wrapper{
+    width:1200px;
+    height:720px;
+    margin:20px auto;
+    background:white;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+    border-radius:18px;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+}
+
+/* HEADER */
+.header{
+    background: linear-gradient(135deg,#0f4c81,#1aa6b7);
+    color:white;
+    padding:20px 30px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo-group{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-group img{
+    height:70px;
+    background:white;
+    padding:6px;
+    border-radius:10px;
+}
+
+.title{
+    text-align:right;
+}
+
+.title h1{
+    margin:0;
+    font-size:20px;
+}
+
+.title p{
+    margin:5px 0 0;
+    font-size:13px;
+    opacity:0.9;
+}
+
+/* CONTENT */
+.content{
+    padding:20px 30px;
+    flex:1;
+}
+
+.info-box{
+    background:#f6f9fc;
+    padding:12px 18px;
+    border-left:5px solid #1aa6b7;
+    margin-bottom:15px;
+    border-radius:8px;
+    font-size:13px;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    overflow:hidden;
+    border-radius:10px;
+}
+
+th{
+    background:#0f4c81;
+    color:white;
+    padding:10px;
+    text-align:center;
+}
+
+td{
+    border-bottom:1px solid #e1e6ef;
+    padding:10px;
+    vertical-align:top;
+}
+
+tr:hover{
+    background:#f0f7ff;
+}
+
+/* FOOTER */
+.footer{
+    text-align:center;
+    font-size:12px;
+    padding:10px;
+    color:#666;
+    background:#f3f6fa;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo-group">
+            <img src="Logo-Poltekkes-Semarang.png">
+            <img src="UiTM-Logo.png">
+        </div>
+
+        <div class="title">
+            <h1>Guest Speaker Visit Programme</h1>
+            <p>Poltekkes Kemenkes Semarang – UiTM Collaboration</p>
+        </div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <div class="info-box">
+            <b>Periode:</b> 23 – 27 Juni 2026 <br>
+            <b>Program:</b> Kuliah Umum, Workshop, Community Service, Akomodasi Guest Speaker
+        </div>
+
+        <table>
+            <tr>
+                <th>Tanggal</th>
+                <th>Waktu</th>
+                <th>Kegiatan</th>
+                <th>Lokasi</th>
+                <th>Peserta</th>
+                <th>Keterangan</th>
+            </tr>
+
+            <tr>
+                <td>23 Juni 2026</td>
+                <td>Check-in</td>
+                <td>Kedatangan & Akomodasi</td>
+                <td>Poltekkes Semarang</td>
+                <td>Guest Speaker</td>
+                <td>Penjemputan</td>
+            </tr>
+
+            <tr>
+                <td>24 Juni 2026</td>
+                <td>09.00–11.00</td>
+                <td>Kuliah Umum / Public Lecture</td>
+                <td>Theatre Hall (Hybrid)</td>
+                <td>Mahasiswa</td>
+                <td>Health Informatics Program</td>
+            </tr>
+
+            <tr>
+                <td>25–26 Juni 2026</td>
+                <td>08.00–16.00</td>
+                <td>Workshop PLS-SEM</td>
+                <td>ICD-10 Hall</td>
+                <td>Dosen</td>
+                <td>Quantitative Research</td>
+            </tr>
+
+            <tr>
+                <td>26 Juni 2026</td>
+                <td>Full Day</td>
+                <td>Community Service</td>
+                <td>Kampung Batik & Rumah Pintar Durenan Indah</td>
+                <td>Dosen & Mahasiswa</td>
+                <td>Pengabdian Masyarakat</td>
+            </tr>
+
+            <tr>
+                <td>27 Juni 2026</td>
+                <td>Check-out</td>
+                <td>Keberangkatan</td>
+                <td>Poltekkes Semarang</td>
+                <td>Guest Speaker</td>
+                <td>Drop off</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <div class="footer">
+        © Poltekkes Kemenkes Semarang – UiTM Academic Collaboration Programme
+    </div>
+
+</div>
+
+</body>
+</html>
